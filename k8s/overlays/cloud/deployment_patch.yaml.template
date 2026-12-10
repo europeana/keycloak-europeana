@@ -36,3 +36,6 @@ spec:
               value: "${ENABLE_ACCESS_LOGS}"
             - name: KC_SPI_STICKY_SESSION_ENCODER__INFINISPAN__SHOULD_ATTACH_ROUTE
               value: "false"
+            # Keycloak SPI configuration uses double underscores as separators
+            - name: KC_SPI_THEME__STATIC_MAX_AGE
+              value: "${THEME_STATIC_MAX_AGE}"
